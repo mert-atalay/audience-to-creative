@@ -1,5 +1,7 @@
 # audience-to-creative
 
+[![Tests](https://img.shields.io/github/actions/workflow/status/mert-atalay/audience-to-creative/ci.yml?branch=main&label=tests)](https://github.com/mert-atalay/audience-to-creative/actions/workflows/ci.yml)
+
 An end-to-end example pipeline: audience intelligence, then creative recommendations, then generated ad creative, with a human approval step and a memory of what was tried.
 
 Related interactive concept on [mertatalay.com](https://mertatalay.com): [Creative Experiment Memory](https://mertatalay.com/lab/creative-experiment-memory/).
